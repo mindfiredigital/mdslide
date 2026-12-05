@@ -100,7 +100,7 @@ export const DEFAULT_ASSET_URLS: AssetUrls = {
     'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js',
   prismLineNumbersJs:
     'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.js',
-  mermaidJs: 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs',
+  mermaidJs: 'https://cdn.jsdelivr.net/npm/mermaid@12/dist/mermaid.esm.min.mjs',
 };
 
 export type AdmonitionKind = 'note' | 'tip' | 'important' | 'warning' | 'caution';
